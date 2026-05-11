@@ -1,0 +1,31 @@
+# Harvested data — never commit
+pdfs/
+metadata/
+manifest.jsonl
+failed.log
+download.log
+download.pid
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
+*.egg
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.bak
+*.bak2
+viewer.js
+p1.html
+debug/
